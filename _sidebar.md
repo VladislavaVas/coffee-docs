@@ -1,0 +1,4 @@
+- [Главная](README.md)
+- [Меню](menu/README.md)
+  - [Напитки](menu/drinks/README.md)
+- [О нас](about/README.md)
